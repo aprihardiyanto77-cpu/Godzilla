@@ -1,0 +1,124 @@
+<!DOCTYPE html><html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GodzillaGems - Premium Gemstones</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #000;
+            color: #fff;
+        }
+        header {
+            padding: 20px;
+            text-align: center;
+            background: #000;
+            border-bottom: 2px solid #d4af37;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            color: #d4af37;
+            letter-spacing: 2px;
+        }
+        .hero {
+            padding: 80px 20px;
+            text-align: center;
+            background: linear-gradient(180deg, #000 0%, #1a1a1a 100%);
+        }
+        .hero h2 {
+            font-size: 2rem;
+            margin-bottom: 10px;
+            color: #d4af37;
+        }
+        .hero p {
+            font-size: 1.1rem;
+            max-width: 600px;
+            margin: auto;
+        }
+        .cta-btn {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 12px 28px;
+            background: #d4af37;
+            color: #000;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 6px;
+        }
+        .section {
+            padding: 60px 20px;
+            text-align: center;
+        }
+        .section h3 {
+            color: #d4af37;
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+        }
+        .gems-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            max-width: 900px;
+            margin: auto;
+        }
+        .gem-card {
+            background: #111;
+            border: 1px solid #333;
+            border-radius: 8px;
+            padding: 20px;
+        }
+        .gem-card h4 {
+            color: #d4af37;
+            margin-bottom: 10px;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            border-top: 1px solid #333;
+            color: #aaa;
+            font-size: 0.9rem;
+        }
+        .wa-btn {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 10px 20px;
+            background: #25d366;
+            color: #000;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 6px;
+        }
+    </style>
+</head>
+<body><header>
+    <h1>GodzillaGems</h1>
+</header><section class="hero">
+    <h2>Premium Black & Gold Gemstone Collection</h2>
+    <p>GodzillaGems menghadirkan batu permata pilihan berkualitas tinggi dengan sentuhan elegan warna hitam dan emas. Cocok untuk kolektor, perhiasan, dan investasi jangka panjang.</p>
+    <a href="#catalog" class="cta-btn">Lihat Koleksi</a>
+</section><section id="catalog" class="section">
+    <h3>Koleksi Batu Permata</h3>
+    <div class="gems-grid">
+        <div class="gem-card">
+            <h4>Black Onyx</h4>
+            <p>Batu elegan dengan karakter kuat & maskulin.</p>
+        </div>
+        <div class="gem-card">
+            <h4>Golden Citrine</h4>
+            <p>Kilau emas cerah yang melambangkan kejayaan.</p>
+        </div>
+        <div class="gem-card">
+            <h4>Obsidian</h4>
+            <p>Keindahan alami dengan aura misterius.</p>
+        </div>
+    </div>
+</section><section class="section">
+    <h3>Hubungi Kami</h3>
+    <p>Siap membeli atau ingin konsultasi batu permata?</p>
+    <a href="https://wa.me/6281224777757" class="wa-btn">Chat WhatsApp</a>
+</section><footer>
+    © 2025 GodzillaGems – Black & Gold Luxury Stones
+</footer></body>
+</html>
